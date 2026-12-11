@@ -1,0 +1,10 @@
+# Rename this file to .gitignore
+data/
+*.zip
+*.keras
+*.h5
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store

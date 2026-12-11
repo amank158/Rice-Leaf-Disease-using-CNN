@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+numpy
+tensorflow   # not needed when using RICE_DEMO=1
