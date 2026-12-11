@@ -6,7 +6,7 @@ Rice leaf disease classifier (bacterial leaf blight, brown spot, leaf smut) usin
 
 Classify rice leaf photos into three common diseases (**bacterial leaf blight**, **brown spot** and **leaf smut**) using classical machine learning and deep learning, then try the model in a small web app.
 
-Capstone project PRCP-1001. The notebook covers data analysis, augmentation experiments, model comparison and a challenges report. The `app/` folder serves the trained model behind a simple upload page.
+The notebook covers data analysis, augmentation experiments, model comparison and a challenges report. The `app/` folder serves the trained model behind a simple upload page.
 
 ## Contents
 
